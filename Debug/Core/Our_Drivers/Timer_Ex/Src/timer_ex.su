@@ -1,0 +1,4 @@
+../Core/Our_Drivers/Timer_Ex/Src/timer_ex.c:12:6:Tick_Timer_Initialization	16	static
+../Core/Our_Drivers/Timer_Ex/Src/timer_ex.c:16:6:Tick_Timer_Set_Time	16	static
+../Core/Our_Drivers/Timer_Ex/Src/timer_ex.c:23:6:Tick_Timer_Stop_Time	16	static
+../Core/Our_Drivers/Timer_Ex/Src/timer_ex.c:27:6:Tick_Timer_Check_Elapsed_Time	24	static

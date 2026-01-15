@@ -1,0 +1,2 @@
+../Core/Our_Drivers/Modbus_Ex/Src/modbus_crc16.c:11:10:CRC16_Calculate	24	static
+../Core/Our_Drivers/Modbus_Ex/Src/modbus_crc16.c:87:10:CRC16_Calculate_LookUp_Table	24	static

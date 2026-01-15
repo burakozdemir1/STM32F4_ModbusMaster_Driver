@@ -1,0 +1,3 @@
+../Core/Our_Drivers/UART_Ex/Src/uart_ex.c:14:6:UARTx_Initialization	2
+../Core/Our_Drivers/UART_Ex/Src/uart_ex.c:22:6:UARTx_Write_Single_Char	4
+../Core/Our_Drivers/UART_Ex/Src/uart_ex.c:34:6:UARTx_Write_String	4

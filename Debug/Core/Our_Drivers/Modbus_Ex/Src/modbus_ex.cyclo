@@ -1,0 +1,11 @@
+../Core/Our_Drivers/Modbus_Ex/Src/modbus_ex.c:28:6:Modbus_Master_Control	48
+../Core/Our_Drivers/Modbus_Ex/Src/modbus_ex.c:380:9:Modbus_Master_Write	2
+../Core/Our_Drivers/Modbus_Ex/Src/modbus_ex.c:402:6:Modbus_Read_Coil_Status	3
+../Core/Our_Drivers/Modbus_Ex/Src/modbus_ex.c:416:6:Modbus_Read_Input_Status	3
+../Core/Our_Drivers/Modbus_Ex/Src/modbus_ex.c:431:6:Modbus_Read_Holding_Register	3
+../Core/Our_Drivers/Modbus_Ex/Src/modbus_ex.c:445:6:Modbus_Read_Input_Registers	3
+../Core/Our_Drivers/Modbus_Ex/Src/modbus_ex.c:459:6:Modbus_Write_Single_Coil	3
+../Core/Our_Drivers/Modbus_Ex/Src/modbus_ex.c:474:6:Modbus_Write_Multiple_Coils	3
+../Core/Our_Drivers/Modbus_Ex/Src/modbus_ex.c:491:6:Modbus_Write_Single_Register	3
+../Core/Our_Drivers/Modbus_Ex/Src/modbus_ex.c:506:6:Modbus_Write_Multiple_Registers	4
+../Core/Our_Drivers/Modbus_Ex/Src/modbus_ex.c:528:6:areElementsEqual	3

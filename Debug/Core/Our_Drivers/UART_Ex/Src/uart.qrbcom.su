@@ -1,0 +1,2 @@
+../Core/Our_Drivers/UART_Ex/Src/uart.qrbcom.c:23:6:UARTx_Cell_Comm_Initialization	8	static
+../Core/Our_Drivers/UART_Ex/Src/uart.qrbcom.c:41:5:UARTx_Printf	16	static

@@ -1,0 +1,6 @@
+../Core/Our_Drivers/UART_Ex/Src/ring_buffer.c:12:6:Ring_Buffer_Initialization	24	static
+../Core/Our_Drivers/UART_Ex/Src/ring_buffer.c:21:6:Ring_Buffer_Is_Empty	16	static
+../Core/Our_Drivers/UART_Ex/Src/ring_buffer.c:25:6:Ring_Buffer_Is_Fully	24	static
+../Core/Our_Drivers/UART_Ex/Src/ring_buffer.c:35:6:Ring_Buffer_Add	24	static
+../Core/Our_Drivers/UART_Ex/Src/ring_buffer.c:53:6:Ring_Buffer_Subtract	24	static
+../Core/Our_Drivers/UART_Ex/Src/ring_buffer.c:70:6:Ring_Buffer_Clear	16	static
